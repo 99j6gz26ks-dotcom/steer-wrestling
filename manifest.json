@@ -1,0 +1,27 @@
+{
+  "name": "Steer Wrestling — Indoor Rodeo",
+  "short_name": "Steer Wrestling",
+  "description": "Run down the steer, leap from your horse and throw him down for the fastest rodeo time. Solo time trial or 2-player pass and play.",
+  "id": "./",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b111c",
+  "theme_color": "#0c111b",
+  "categories": ["games", "sports", "entertainment"],
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
